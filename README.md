@@ -168,7 +168,7 @@ codegraph-voyage index --provider fake
 
 `codegraph-voyage` supports routing embeddings through the private AutomaticAI LLM gateway (`https://api.automaticai.io/v1/embeddings`).
 
-Set `AUTOMATICAI_API_KEY` (or it will automatically resolve from 1Password at `op://DeLoSecrets/NewAPI Virtual Keys/codegraph-voyage`):
+Set `AUTOMATICAI_API_KEY` (or it will automatically resolve from DeLoSecrets at `op://DeLoSecrets/NewAPI Virtual Keys/codegraph-voyage`):
 
 ```bash
 export AUTOMATICAI_API_KEY="$(op read 'op://DeLoSecrets/NewAPI Virtual Keys/codegraph-voyage')"
@@ -192,7 +192,7 @@ You can choose any embedding model available on OpenRouter (e.g. `voyage-4`, `vo
 ## Voyage AI (default)
 
 Voyage is the built-in default provider when no configuration is present.
-Set `VOYAGE_API_KEY` in your environment, for example from 1Password:
+Set `VOYAGE_API_KEY` in your environment, for example from DeLoSecrets:
 
 ```bash
 export VOYAGE_API_KEY="$(op read 'op://DeLoSecrets/Voyage AI/API Key')"
